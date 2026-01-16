@@ -1,9 +1,9 @@
 This is the ACCESS fork of **CDEPS** (`ESCOMP/CDEPS/` -- the [canonical repository](https://github.com/ESCOMP/CDEPS/)), used for ACCCES3 models (currently [ACCESS-OM3](https://github.com/accESS-NRI/access-om3), see http://access-om3-configs.access-hive.org.au/ and https://github.com/accESS-NRI/access-om3-configs for details). It's built into [access3-share](https://github.com/accESS-NRI/access3-share) using submodules.
 
 This fork management approach is also used in many OM3 components, examples:
- 1. https://github.com/access-nri/mom6/wiki
- 1. https://github.com/ACCESS-NRI/WW3/wiki
- 1. https://github.com/ACCESS-NRI/CICE/wiki
+ 1. https://github.com/access-nri/mom6/wiki;
+ 1. https://github.com/ACCESS-NRI/WW3/wiki;
+ 1. https://github.com/ACCESS-NRI/CICE/wiki.
 
 # Versions
 
@@ -14,7 +14,7 @@ e.g.
 
 `cdeps1.0.87-1` is ACCESS version 1 based on [the upstream version](https://github.com/ESCOMP/CDEPS/releases/tag/cdeps1.0.87) `cdeps1.0.87`
 
-versions in this repository should be added to the git submodule [text](https://github.com/ACCESS-NRI/access3-share/tree/main/CMEPS).
+versions in this repository should be added to the git submodule [here](https://github.com/ACCESS-NRI/access3-share/tree/main/CMEPS).
 
 # Updating
 
